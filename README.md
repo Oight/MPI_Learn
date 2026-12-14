@@ -17,10 +17,14 @@ sudo apt install openmpi-bin openmpi-common libopenmpi-dev
 
 ```bash
 // 编译：
+// 如果是.c文件：
 mpicc program_name.c -o program
+// 如果是.cc 或.cpp 文件：
+mpicxx program_name.cc -o program 
+或
+mpic++ program_name.cpp -o program
 
 // 运行：
-
 mpirun -np 核心数 program
 ```
 
